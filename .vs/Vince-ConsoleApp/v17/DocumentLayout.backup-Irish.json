@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\eguil\\OneDrive\\Desktop\\C# ASP.NET Projects\\Vince-ConsoleApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{93C9ED60-0C5F-4788-8CE9-84C969CF5742}|Vince-ConsoleApp\\Vince-ConsoleApp.csproj|c:\\users\\eguil\\onedrive\\desktop\\c# asp.net projects\\vince-consoleapp\\vince-consoleapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93C9ED60-0C5F-4788-8CE9-84C969CF5742}|Vince-ConsoleApp\\Vince-ConsoleApp.csproj|solutionrelative:vince-consoleapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93C9ED60-0C5F-4788-8CE9-84C969CF5742}|Vince-ConsoleApp\\Vince-ConsoleApp.csproj|c:\\users\\eguil\\onedrive\\desktop\\c# asp.net projects\\vince-consoleapp\\vince-consoleapp\\stack\\stack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93C9ED60-0C5F-4788-8CE9-84C969CF5742}|Vince-ConsoleApp\\Vince-ConsoleApp.csproj|solutionrelative:vince-consoleapp\\stack\\stack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Stack.cs",
+              "DocumentMoniker": "C:\\Users\\eguil\\OneDrive\\Desktop\\C# ASP.NET Projects\\Vince-ConsoleApp\\Vince-ConsoleApp\\Stack\\Stack.cs",
+              "RelativeDocumentMoniker": "Vince-ConsoleApp\\Stack\\Stack.cs",
+              "ToolTip": "C:\\Users\\eguil\\OneDrive\\Desktop\\C# ASP.NET Projects\\Vince-ConsoleApp\\Vince-ConsoleApp\\Stack\\Stack.cs",
+              "RelativeToolTip": "Vince-ConsoleApp\\Stack\\Stack.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T03:42:41.402Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\eguil\\OneDrive\\Desktop\\C# ASP.NET Projects\\Vince-ConsoleApp\\Vince-ConsoleApp\\Program.cs",
+              "RelativeDocumentMoniker": "Vince-ConsoleApp\\Program.cs",
+              "ToolTip": "C:\\Users\\eguil\\OneDrive\\Desktop\\C# ASP.NET Projects\\Vince-ConsoleApp\\Vince-ConsoleApp\\Program.cs",
+              "RelativeToolTip": "Vince-ConsoleApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-08T15:51:14.188Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

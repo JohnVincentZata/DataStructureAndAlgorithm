@@ -1,0 +1,14 @@
+C:\Users\eguil\OneDrive\Desktop\C# ASP.NET Projects\Vince-ConsoleApp\Vince-ConsoleApp\bin\Debug\net8.0\Vince-ConsoleApp.exe
+C:\Users\eguil\OneDrive\Desktop\C# ASP.NET Projects\Vince-ConsoleApp\Vince-ConsoleApp\bin\Debug\net8.0\Vince-ConsoleApp.deps.json
+C:\Users\eguil\OneDrive\Desktop\C# ASP.NET Projects\Vince-ConsoleApp\Vince-ConsoleApp\bin\Debug\net8.0\Vince-ConsoleApp.runtimeconfig.json
+C:\Users\eguil\OneDrive\Desktop\C# ASP.NET Projects\Vince-ConsoleApp\Vince-ConsoleApp\bin\Debug\net8.0\Vince-ConsoleApp.dll
+C:\Users\eguil\OneDrive\Desktop\C# ASP.NET Projects\Vince-ConsoleApp\Vince-ConsoleApp\bin\Debug\net8.0\Vince-ConsoleApp.pdb
+C:\Users\eguil\OneDrive\Desktop\C# ASP.NET Projects\Vince-ConsoleApp\Vince-ConsoleApp\obj\Debug\net8.0\Vince-ConsoleApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\eguil\OneDrive\Desktop\C# ASP.NET Projects\Vince-ConsoleApp\Vince-ConsoleApp\obj\Debug\net8.0\Vince-ConsoleApp.AssemblyInfoInputs.cache
+C:\Users\eguil\OneDrive\Desktop\C# ASP.NET Projects\Vince-ConsoleApp\Vince-ConsoleApp\obj\Debug\net8.0\Vince-ConsoleApp.AssemblyInfo.cs
+C:\Users\eguil\OneDrive\Desktop\C# ASP.NET Projects\Vince-ConsoleApp\Vince-ConsoleApp\obj\Debug\net8.0\Vince-ConsoleApp.csproj.CoreCompileInputs.cache
+C:\Users\eguil\OneDrive\Desktop\C# ASP.NET Projects\Vince-ConsoleApp\Vince-ConsoleApp\obj\Debug\net8.0\Vince-ConsoleApp.dll
+C:\Users\eguil\OneDrive\Desktop\C# ASP.NET Projects\Vince-ConsoleApp\Vince-ConsoleApp\obj\Debug\net8.0\refint\Vince-ConsoleApp.dll
+C:\Users\eguil\OneDrive\Desktop\C# ASP.NET Projects\Vince-ConsoleApp\Vince-ConsoleApp\obj\Debug\net8.0\Vince-ConsoleApp.pdb
+C:\Users\eguil\OneDrive\Desktop\C# ASP.NET Projects\Vince-ConsoleApp\Vince-ConsoleApp\obj\Debug\net8.0\Vince-ConsoleApp.genruntimeconfig.cache
+C:\Users\eguil\OneDrive\Desktop\C# ASP.NET Projects\Vince-ConsoleApp\Vince-ConsoleApp\obj\Debug\net8.0\ref\Vince-ConsoleApp.dll

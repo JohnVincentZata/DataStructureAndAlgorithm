@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\eguil\\OneDrive\\Desktop\\C# ASP.NET Projects\\Vince-ConsoleApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{93C9ED60-0C5F-4788-8CE9-84C969CF5742}|Vince-ConsoleApp\\Vince-ConsoleApp.csproj|c:\\users\\eguil\\onedrive\\desktop\\c# asp.net projects\\vince-consoleapp\\vince-consoleapp\\packageexam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93C9ED60-0C5F-4788-8CE9-84C969CF5742}|Vince-ConsoleApp\\Vince-ConsoleApp.csproj|solutionrelative:vince-consoleapp\\packageexam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93C9ED60-0C5F-4788-8CE9-84C969CF5742}|Vince-ConsoleApp\\Vince-ConsoleApp.csproj|c:\\users\\eguil\\onedrive\\desktop\\c# asp.net projects\\vince-consoleapp\\vince-consoleapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93C9ED60-0C5F-4788-8CE9-84C969CF5742}|Vince-ConsoleApp\\Vince-ConsoleApp.csproj|solutionrelative:vince-consoleapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93C9ED60-0C5F-4788-8CE9-84C969CF5742}|Vince-ConsoleApp\\Vince-ConsoleApp.csproj|c:\\users\\eguil\\onedrive\\desktop\\c# asp.net projects\\vince-consoleapp\\vince-consoleapp\\test.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93C9ED60-0C5F-4788-8CE9-84C969CF5742}|Vince-ConsoleApp\\Vince-ConsoleApp.csproj|solutionrelative:vince-consoleapp\\test.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\eguil\\OneDrive\\Desktop\\C# ASP.NET Projects\\Vince-ConsoleApp\\Vince-ConsoleApp\\Program.cs",
+              "RelativeDocumentMoniker": "Vince-ConsoleApp\\Program.cs",
+              "ToolTip": "C:\\Users\\eguil\\OneDrive\\Desktop\\C# ASP.NET Projects\\Vince-ConsoleApp\\Vince-ConsoleApp\\Program.cs",
+              "RelativeToolTip": "Vince-ConsoleApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-08T15:51:14.188Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Test.cs",
+              "DocumentMoniker": "C:\\Users\\eguil\\OneDrive\\Desktop\\C# ASP.NET Projects\\Vince-ConsoleApp\\Vince-ConsoleApp\\Test.cs",
+              "RelativeDocumentMoniker": "Vince-ConsoleApp\\Test.cs",
+              "ToolTip": "C:\\Users\\eguil\\OneDrive\\Desktop\\C# ASP.NET Projects\\Vince-ConsoleApp\\Vince-ConsoleApp\\Test.cs",
+              "RelativeToolTip": "Vince-ConsoleApp\\Test.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-08T15:58:53.223Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PackageExam.cs",
+              "DocumentMoniker": "C:\\Users\\eguil\\OneDrive\\Desktop\\C# ASP.NET Projects\\Vince-ConsoleApp\\Vince-ConsoleApp\\PackageExam.cs",
+              "RelativeDocumentMoniker": "Vince-ConsoleApp\\PackageExam.cs",
+              "ToolTip": "C:\\Users\\eguil\\OneDrive\\Desktop\\C# ASP.NET Projects\\Vince-ConsoleApp\\Vince-ConsoleApp\\PackageExam.cs",
+              "RelativeToolTip": "Vince-ConsoleApp\\PackageExam.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAQwB4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-08T15:18:14.562Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
