@@ -7,6 +7,7 @@ C:\Users\eguil\OneDrive\Desktop\C# ASP.NET Projects\Vince-ConsoleApp\Vince-Conso
 C:\Users\eguil\OneDrive\Desktop\C# ASP.NET Projects\Vince-ConsoleApp\Vince-ConsoleApp\obj\Debug\net8.0\Vince-ConsoleApp.AssemblyInfoInputs.cache
 C:\Users\eguil\OneDrive\Desktop\C# ASP.NET Projects\Vince-ConsoleApp\Vince-ConsoleApp\obj\Debug\net8.0\Vince-ConsoleApp.AssemblyInfo.cs
 C:\Users\eguil\OneDrive\Desktop\C# ASP.NET Projects\Vince-ConsoleApp\Vince-ConsoleApp\obj\Debug\net8.0\Vince-ConsoleApp.csproj.CoreCompileInputs.cache
+C:\Users\eguil\OneDrive\Desktop\C# ASP.NET Projects\Vince-ConsoleApp\Vince-ConsoleApp\obj\Debug\net8.0\Vince-ConsoleApp.sourcelink.json
 C:\Users\eguil\OneDrive\Desktop\C# ASP.NET Projects\Vince-ConsoleApp\Vince-ConsoleApp\obj\Debug\net8.0\Vince-ConsoleApp.dll
 C:\Users\eguil\OneDrive\Desktop\C# ASP.NET Projects\Vince-ConsoleApp\Vince-ConsoleApp\obj\Debug\net8.0\refint\Vince-ConsoleApp.dll
 C:\Users\eguil\OneDrive\Desktop\C# ASP.NET Projects\Vince-ConsoleApp\Vince-ConsoleApp\obj\Debug\net8.0\Vince-ConsoleApp.pdb
